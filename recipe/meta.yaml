@@ -1,5 +1,5 @@
 {% set name = "abi3info" %}
-{% set version = "2026.9.25" %}
+{% set version = "2026.12.29" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/abi3info-{{ version }}.tar.gz
-  sha256: bfca7d2845517c15cee1ae5c4be0d4803070ac6837e9b0c4da1317b72b64dbc9
+  sha256: c1bf3ac16eb7e2aacb120c0f7618599ccd26b625c64e4dd034dddd3a81bf06c3
 
 build:
   noarch: python
